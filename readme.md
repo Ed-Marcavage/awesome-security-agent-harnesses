@@ -222,6 +222,7 @@ Isolation for running agent-generated code and untrusted targets.
 - [OpenShell](https://github.com/NVIDIA/OpenShell) - NVIDIA's runtime that enforces an agent's file, syscall, network, and credential access from outside the agent's own process: a gateway manages sandboxes, a supervisor beside each one checks outbound requests, and YAML policies compile to OPA/Rego. Apache-2.0.
 - [Sandbox Runtime](https://github.com/anthropic-experimental/sandbox-runtime) - Anthropic's lightweight tool for enforcing filesystem and network restrictions on agents.
 - [Tether](https://arxiv.org/abs/2611.25599) - Runtime policy engine that monitors agent actions at the system level and enforces stateful policies written in Lean, so invariants such as no network access after reading a sensitive file can be formally verified; the authors report blocking all in-scope attacks on coding-agent benchmarks with under 5% benign false positives.
+- [virtx](https://github.com/brekkylab/virtx) - Open-source microVM sandbox for AI agents: each sandbox is a disposable libkrun Linux VM with its own guest kernel behind the hypervisor, its network can be cut entirely, and it needs no Docker or daemon. Apache-2.0.
 
 ## Cyber Ranges and Attack Emulation
 
