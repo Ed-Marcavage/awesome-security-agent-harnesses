@@ -214,6 +214,7 @@ Security capabilities exposed to somebody else's agent: MCP servers, disassemble
 - [pry](https://github.com/quietwell/pry) - MCP server for live Windows kernel research on a lab VM: a kernel driver and user-mode agent expose memory, handles, breakpoints, DbgEng, and headless IDA and Ghidra, with a compile-and-compare loop for reconstructed functions.
 - [REA](https://github.com/morluto/rea) - Local CLI and MCP analysis tools with source-linked evidence for shipped binaries and JavaScript/Electron apps, plus a reverse-engineer-anything skill; deep native analysis requires separately installed Hopper, Ghidra, or IDA.
 - [ReVa](https://github.com/cyberkaida/reverse-engineering-assistant) - Ghidra extension providing an MCP server for agent-driven reverse engineering.
+- [shipvet](https://github.com/bradley0710/shipvet) - Zero-dependency local-first MCP server (10 read-only tools) and Agent Skill catching 7-ecosystem slopsquatting, hardcoded secrets, BiDi/zero-width prompt injections (`AI-006`), MCP config flaws, Terraform/K8s/GHA IaC issues, and copyleft/CycloneDX 1.5 SBOM risks before commit. `SKILL.md`.
 - [usb-rea](https://github.com/emirmrkaljevic/usb-rea) - MCP server and CLI that infers USB gadget protocols from labelled captures and generates a pyusb driver.
 
 ## Agent Sandboxes
