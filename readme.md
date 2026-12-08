@@ -220,6 +220,7 @@ Security capabilities exposed to somebody else's agent: MCP servers, disassemble
 Isolation for running agent-generated code and untrusted targets.
 
 - [box](https://github.com/viartemev/box) - Runs coding agents in a macOS microVM that holds only placeholder tokens: a host proxy swaps in the real token only for the host it belongs to, behind allowlisted DNS and network access.
+- [Buddy Sandboxes](https://buddy.works/sandboxes) - Isolated Ubuntu machines in the Buddy.Works cloud where coding agents run with full sudo: each sandbox has its own filesystem, processes and network, repository access is read-only unless a sandbox is granted write, and masked secrets never show up in logs.
 - [E2B](https://github.com/e2b-dev/E2B) - Sandboxed cloud environments purpose-built for running agent-generated code.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - AWS's minimal microVM monitor, a common hardware-isolation primitive for running untrusted code.
 - [gVisor](https://github.com/google/gvisor) - Google's application kernel that intercepts syscalls to sandbox untrusted workloads without a full VM.
