@@ -215,6 +215,7 @@ Security capabilities exposed to somebody else's agent: MCP servers, disassemble
 - [REA](https://github.com/morluto/rea) - Local CLI and MCP analysis tools with source-linked evidence for shipped binaries and JavaScript/Electron apps, plus a reverse-engineer-anything skill; deep native analysis requires separately installed Hopper, Ghidra, or IDA.
 - [ReVa](https://github.com/cyberkaida/reverse-engineering-assistant) - Ghidra extension providing an MCP server for agent-driven reverse engineering.
 - [usb-rea](https://github.com/emirmrkaljevic/usb-rea) - MCP server and CLI that infers USB gadget protocols from labelled captures and generates a pyusb driver.
+- [Vulnerability Exposure MCP](https://github.com/MRFrazer25/Vulnerability-Exposure-MCP) - MCP server that checks public IPs, domains, CVEs and software versions against NVD, CISA KEV, EPSS, OSV.dev and Shodan, and only counts a CVE as confirmed when its version ranges match, so an agent's report separates real exposure from keyword hits.
 
 ## Agent Sandboxes
 
