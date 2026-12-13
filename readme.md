@@ -202,6 +202,7 @@ Security capabilities exposed to somebody else's agent: MCP servers, disassemble
 - [Arkana](https://github.com/JameZUK/Arkana) - MCP server putting 308 binary-analysis tools behind one prompt, including angr decompilation, symbolic execution, and data- and control-dependency queries, plus signature engines, emulation, and interactive debugging with snapshots.
 - [Binary Ninja Headless MCP](https://github.com/mrphrazer/binary-ninja-headless-mcp) - Headless Binary Ninja MCP server exposing 180 analysis tools to agents.
 - [Burp Suite MCP](https://github.com/PortSwigger/mcp-server) - PortSwigger's own MCP server, connecting agents to Burp Suite's proxy, scanner, and repeater.
+- [ClawGuard](https://github.com/ApatheticMioz/clawguard) - Zero-dependency security scanner that audits AI agent infrastructure on disk (harness configs, MCP server definitions, SKILL.md skills) against 26 rules mapped to 2026 incidents; ships as an MCP server, CLI, GitHub Action, and Docker image. MIT. 
 - [Claude Code CyberSecurity Skills](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill) - Nineteen skills spanning offensive security, defensive operations, reverse engineering, threat hunting, and SOC automation. `SKILL.md`.
 - [codebadger](https://github.com/qcri/codebadger) - Containerized MCP server exposing Joern code-property graphs to agents for data-flow tracing, taint analysis, and program slicing across source-code repositories.
 - [DAILA](https://github.com/mahaloz/DAILA) - Decompiler-agnostic plugin for using AI assistance inside your decompiler.
