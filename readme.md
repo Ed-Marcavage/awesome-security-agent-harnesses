@@ -200,6 +200,7 @@ Security capabilities exposed to somebody else's agent: MCP servers, disassemble
 
 - [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) - Community library of 800+ skills across 29 security domains, mapped to MITRE ATT&CK and NIST CSF; not affiliated with Anthropic despite the name. `SKILL.md`.
 - [Arkana](https://github.com/JameZUK/Arkana) - MCP server putting 308 binary-analysis tools behind one prompt, including angr decompilation, symbolic execution, and data- and control-dependency queries, plus signature engines, emulation, and interactive debugging with snapshots.
+- [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec) - Read-only MCP server that scores Solana token risk for agents: a RugCheck score with its open risk flags, mint and freeze authority, LP lock, top holder, Token-2022 transfer fee, price and liquidity, plus 50 decoded Solana error fixes.
 - [Binary Ninja Headless MCP](https://github.com/mrphrazer/binary-ninja-headless-mcp) - Headless Binary Ninja MCP server exposing 180 analysis tools to agents.
 - [Burp Suite MCP](https://github.com/PortSwigger/mcp-server) - PortSwigger's own MCP server, connecting agents to Burp Suite's proxy, scanner, and repeater.
 - [Claude Code CyberSecurity Skills](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill) - Nineteen skills spanning offensive security, defensive operations, reverse engineering, threat hunting, and SOC automation. `SKILL.md`.
