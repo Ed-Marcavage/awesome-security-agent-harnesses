@@ -221,6 +221,7 @@ Security capabilities exposed to somebody else's agent: MCP servers, disassemble
 Isolation for running agent-generated code and untrusted targets.
 
 - [box](https://github.com/viartemev/box) - Runs coding agents in a macOS microVM that holds only placeholder tokens: a host proxy swaps in the real token only for the host it belongs to, behind allowlisted DNS and network access.
+- [BrowserBox](https://browserbox.io) - Commercial self-hosted remote browser isolation runtime for opening untrusted web targets on a remote host or Linux Fleet instead of the endpoint, enforcing clipboard, file-transfer, navigation, and private-network policies with API control and human handoff (evaluation available).
 - [E2B](https://github.com/e2b-dev/E2B) - Sandboxed cloud environments purpose-built for running agent-generated code.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - AWS's minimal microVM monitor, a common hardware-isolation primitive for running untrusted code.
 - [gVisor](https://github.com/google/gvisor) - Google's application kernel that intercepts syscalls to sandbox untrusted workloads without a full VM.
