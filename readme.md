@@ -181,6 +181,7 @@ Attacker and defender agents run against each other or feed each other: attack-d
 - [llms-are-acd](https://github.com/r4wd3r/llms-are-acd) - Adapter that turns CybORG CAGE 4 observations into text for LLM blue agents and mixed LLM and RL defender teams, from the paper *Large Language Models are Autonomous Cyber Defenders*, where RL baselines still beat the LLMs on CAGE reward.
 - [NeuroPurple](https://github.com/JoasASantos/NeuroPurple) - Defensive inversion of NeuroSploit that reuses the offensive engine as ground truth for detection engineering, rewarding coverage gained minus time to detect minus a heavy false-positive penalty, and growing its own playbook library.
 - [OpenClaw AWD Arena](https://github.com/LYiHub/OpenClaw-AWD-Arena) - Attack-with-defense platform where several LLM agents attack each other's services and patch their own in timed rounds, with a referee engine for scoring and a live spectator UI; documentation in Chinese.
+- [REVENANT](https://github.com/Insider77Circle/REVENANT) - Governed learning layer for the ARTEX autonomous pentest framework: passively studies hostile fork ecosystems to build detection for this tooling class, with adoption gated on held-out benchmarks and recorded owner approval. Defensive research only.
 
 ### Deception Against Attacker Agents
 
