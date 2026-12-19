@@ -198,6 +198,7 @@ Honeypots and lures built to catch, slow, or turn LLM-driven attackers.
 
 Security capabilities exposed to somebody else's agent: MCP servers, disassembler plugins, and broad skill libraries. These supply the tools and methodology a harness calls; they do not own the agent loop themselves.
 
+- [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Trustabl's deterministic scanner and MCP server that checks AI agent and MCP server code for reliability and security misconfigurations across nine SDKs and seven languages, entirely locally with no LLM, then applies suggested fixes as targeted edits.
 - [Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) - Community library of 800+ skills across 29 security domains, mapped to MITRE ATT&CK and NIST CSF; not affiliated with Anthropic despite the name. `SKILL.md`.
 - [Arkana](https://github.com/JameZUK/Arkana) - MCP server putting 308 binary-analysis tools behind one prompt, including angr decompilation, symbolic execution, and data- and control-dependency queries, plus signature engines, emulation, and interactive debugging with snapshots.
 - [Binary Ninja Headless MCP](https://github.com/mrphrazer/binary-ninja-headless-mcp) - Headless Binary Ninja MCP server exposing 180 analysis tools to agents.
