@@ -301,6 +301,7 @@ Task sets and ground truth for measuring whether a harness actually works.
 - [SecRespond](https://github.com/Alibaba-NLP/qqr/tree/main/data/secrespond) - Alibaba's post-compromise benchmark: forensic disk snapshots of ten compromised cloud hosts plus host-security alerts, graded against checklists for intrusion findings, baseline and vulnerability risks, and a remediation plan; none of 23 models fully detected and remediated any single range.
 - [SIABench](https://github.com/llmslayer/SIABench) - Security incident analysis benchmark with 25 investigation scenarios and 229 questions across network forensics, memory forensics, and malware analysis, plus 135 alert-triage cases; still marked as under development.
 - [SOCBench](https://github.com/DeepTempo/socbench) - DeepTempo's open harness and benchmark for SOC capabilities, scored on efficacy, cost, latency, and reliability, with detection and vulnerability patching live so far.
+- [SovereignGateBench](https://github.com/Chargezen/sovereign-gate-bench) - Apache-2.0 benchmark of 1,100 enterprise MCP action-gate, cross-tenant ACL, and field-level redaction cases paired with a 25-probe NVIDIA Garak enterprise plugin and TLA+-verified state invariants for local and VPC-hosted agents.
 
 ### Attack-Defense
 
