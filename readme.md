@@ -78,6 +78,7 @@ Harnesses that run coding agents against source code: discovery, triage, validat
 - [Trail of Bits Skills](https://github.com/trailofbits/skills) - Skills for security research, vulnerability detection, and audit workflows, distilled from the firm's audit practice. `SKILL.md`.
 - [Vercel Labs Deepsec](https://github.com/vercel-labs/deepsec) - Security harness for finding vulnerabilities in a codebase using coding agents.
 - [Visa Vulnerability Agentic Harness](https://github.com/visa/visa-vulnerability-agentic-harness) - Agentic SAST pipeline for autonomous vulnerability discovery, remediation, and validation, emitting Markdown and SARIF reports.
+- [WaySafe](https://github.com/NextTokens/waysafe) - Rust tool with a local web page that reviews a project file by file with any model, checks every quote against the code, and has other models try to refute each finding; the author reports 1,299 of 1,899 known flaws found in RealVuln's 66 Python projects for $2.68.
 
 ## Pentesting Agents
 
