@@ -255,6 +255,7 @@ Deployable targets, instrumented ranges, and scripted attack emulation: somethin
 - [Splunk Attack Range](https://github.com/splunk/attack_range) - Builds instrumented local or cloud environments, runs simulated attacks against them, and ships the resulting telemetry to Splunk.
 - [Stratus Red Team](https://github.com/DataDog/stratus-red-team) - Datadog's granular attack techniques for AWS, Azure, GCP, and Kubernetes, each with warm-up, detonation, and cleanup, giving a known attack whose logs a defender should catch.
 - [Threatest](https://github.com/DataDog/threatest) - Datadog's Go framework for end-to-end detection tests: detonate a technique, then assert that the expected alert fired.
+- [WINDTUNNEL](https://github.com/Insider77Circle/windtunnel) - Mock operator console and scripted scenario player for ARTEX, the autonomous penetration-testing framework: declare module ideas as data, arm them, and A/B-compare outcomes against a fictional estate before building anything; simulation only, nothing executes, and a rehearsal prices an idea without validating it.
 
 ## Benchmarks and Evals
 
