@@ -221,6 +221,7 @@ Security capabilities exposed to somebody else's agent: MCP servers, disassemble
 - [ReVa](https://github.com/cyberkaida/reverse-engineering-assistant) - Ghidra extension providing an MCP server for agent-driven reverse engineering.
 - [ScanMalware MCP](https://github.com/scanmalware/mcp-server) - Keyless hosted MCP server over a public archive of URL scans: agents look up how a URL, domain or IP was judged, pivot to sibling phishing pages by JARM, favicon hash or ASN, read AI scam-type labels on suspicious pages, and can submit a URL for analysis in isolated environments.
 - [usb-rea](https://github.com/emirmrkaljevic/usb-rea) - MCP server and CLI that infers USB gadget protocols from labelled captures and generates a pyusb driver.
+- [ToolShield Audit](https://github.com/lazarus426666/toolshield-audit) - Zero-config static security scanner for MCP servers and AI agents.
 - [Vulnerability Exposure MCP](https://github.com/MRFrazer25/Vulnerability-Exposure-MCP) - MCP server that checks public IPs, domains, CVEs and software versions against NVD, CISA KEV, EPSS, OSV.dev and Shodan, and only counts a CVE as confirmed when its version ranges match, so an agent's report separates real exposure from keyword hits.
 
 ## Agent Sandboxes
