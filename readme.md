@@ -57,6 +57,7 @@ The same holds on defense. An AI SOC agent writes plausible verdicts and plausib
 
 Harnesses that run coding agents against source code: discovery, triage, validation, and patching.
 
+- [Deadfall Shield](https://github.com/alexcarney460-hue/deadfall-shield-action) - Zero-dependency Python stdlib PR security auditor GitHub Action and closed-loop sandbox auto-patcher (blind CWE triage, syntax/test validation, Overwatch re-audit, atomic 2PC rollback) backed by Deadfall Strict-ZDR 35B-A3B models.
 - [0 Security](https://github.com/0sec-labs/0) - Security harness with a local web console for vulnerability research, verification, and fixes, exposing the same reusable workflows through CLI and MCP.
 - [Anthropic Defending Code Reference Harness](https://github.com/anthropics/defending-code-reference-harness) - Reference implementation for autonomous vulnerability discovery and remediation with Claude, with skills for threat modeling, scanning, triage, and patching.
 - [audit](https://github.com/evilsocket/audit) - Eight-stage discovery agent built on the Claude Code SDK, combining many narrow agents, deliberate disagreement between them, and an explicit reachability gate.
