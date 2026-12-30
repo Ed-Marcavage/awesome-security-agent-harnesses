@@ -197,6 +197,7 @@ Honeypots and lures built to catch, slow, or turn LLM-driven attackers.
 - [DECEIVE](https://github.com/Cisco-Talos/DECEIVE) - Cisco Talos's SSH honeypot where a model simulates the entire Linux server from a plain-language system description, then logs, summarizes, and judges each session.
 - [Deckhead Honeypot](https://github.com/frontsidebus/deckhead-honeypot) - Honeypot fleet that scores how agent-like each visitor is from planted instructions, spec-only routes, bait credentials, and timing, recording the evidence behind every point.
 - [LLM Honeypot](https://github.com/PalisadeResearch/llm-honeypot) - Palisade Research's Cowrie SSH honeypot that hides prompt-injection traps in common command output to make LLM agents reveal themselves and their instructions, with a public dashboard and paper.
+- [SENTINEL](https://github.com/zopair/SENTINEL) - MIT-licensed open-source research prototype that runs bounded synthetic deception experiments and rebuilds an agent's execution evidence from hash-chained events, with a stdio MCP server; a proof of concept, not a production security control, with no real attacker, host, or asset involved.
 
 ## Agent Tooling and Integrations
 
